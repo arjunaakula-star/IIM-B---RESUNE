@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Arjun Rao Aakula - Portfolio</title>
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="style.css">
+    <!-- Configure Tailwind theme to match original app -->
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Geist', 'Arial', 'Helvetica', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="w-full bg-[#121212] min-h-screen selection:bg-white/20 selection:text-white">
+
+    <!-- 500vh container for scrollytelling -->
+    <div id="scrolly-container" class="relative h-[500vh]">
+        <!-- ScrollyCanvas -->
+        <div class="sticky top-0 h-screen w-full overflow-hidden z-0 pointer-events-none">
+            <canvas id="scrolly-canvas" class="absolute inset-0 h-full w-full object-cover"></canvas>
+            
+            <!-- Loading Indicator -->
+            <div id="loading-overlay" class="absolute inset-0 flex items-center justify-center bg-[#121212] z-10 transition-opacity duration-500">
+                <span class="text-white/50 animate-pulse text-sm font-medium tracking-widest uppercase">Loading Sequence...</span>
+            </div>
+        </div>
+
+        <!-- Overlay Parallax Text -->
+        <div class="absolute top-0 left-0 w-full h-[500vh] pointer-events-none z-10">
+            <div class="sticky top-0 h-screen w-full">
+                <!-- Section 1 (0% scroll): Center -->
+                <div id="overlay-1" class="absolute inset-0 flex flex-col items-center justify-center text-center px-6 transition-transform-opacity duration-75">
+                    <h1 class="text-5xl md:text-8xl font-black tracking-tighter text-white drop-shadow-2xl mb-4">
+                        Arjun Rao Aakula
+                    </h1>
+                    <p class="text-lg md:text-2xl text-white/70 font-light tracking-widest uppercase">
+                        Builder & Entrepreneur
+                    </p>
+                </div>
+
+                <!-- Section 2 (30% scroll): Left aligned -->
+                <div id="overlay-2" class="opacity-0 translate-y-[100px] absolute inset-0 flex items-center justify-start text-left px-8 md:px-[10%] transition-transform-opacity duration-75">
+                    <div class="max-w-3xl">
+                        <h2 class="text-4xl md:text-7xl font-bold text-white drop-shadow-xl leading-tight">
+                            I build <br />
+                            <span class="text-white/50 italic">zero-to-one products.</span>
+                        </h2>
+                    </div>
+                </div>
+
+                <!-- Section 3 (60% scroll): Right aligned -->
+                <div id="overlay-3" class="opacity-0 translate-y-[100px] absolute inset-0 flex items-center justify-end text-right px-8 md:px-[10%] transition-transform-opacity duration-75">
+                    <div class="max-w-3xl">
+                        <h2 class="text-4xl md:text-7xl font-bold text-white drop-shadow-xl leading-tight">
+                            Bridging <br />
+                            <span class="text-white/50 italic">business & technology.</span>
+                        </h2>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Main Content Sections -->
+    <div class="relative z-20 bg-[#121212]">
+        
+        <!-- Projects Section -->
+        <section id="projects" class="relative z-20 bg-[#121212] min-h-screen flex flex-col justify-center py-32 px-6 md:px-20 shadow-[0_-20px_50px_rgba(0,0,0,0.8)]">
+            <div class="max-w-7xl mx-auto w-full">
+                <!-- Motion element equivalent -->
+                <div class="scroll-anim mb-20 opacity-0 translate-y-12 transition-all duration-700 ease-out">
+                    <h2 class="text-4xl md:text-6xl font-bold text-white mb-6 tracking-tight">Selected Work</h2>
+                    <p class="text-xl text-white/50 max-w-2xl font-light">
+                        A curated selection of my latest projects, focusing on immersive digital experiences.
+                    </p>
+                </div>
+
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                    <!-- Project 1 -->
+                    <div class="scroll-anim opacity-0 translate-y-8 transition-all duration-700 delay-100 ease-out group relative rounded-3xl p-8 backdrop-blur-xl bg-white/[0.03] border border-white/[0.08] hover:bg-white/[0.05] hover:border-white/20 overflow-hidden cursor-pointer">
+                        <div class="absolute inset-0 bg-gradient-to-br from-white/[0.05] to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500 pointer-events-none"></div>
+                        <div class="relative z-10 flex flex-col h-full">
+                            <div class="mb-auto">
+                                <h3 class="text-2xl md:text-3xl font-semibold text-white mb-4 group-hover:text-blue-400 transition-colors duration-300">BeBetter Bowls</h3>
+                                <p class="text-white/60 mb-8 font-light leading-relaxed">Launched a healthy rice-bowl concept targeting affordable high-protein meals for students, generating ₹50K+ revenue. Designed portion sizing, ingredient sourcing, and pricing while operating within a ₹250 experiment budget.</p>
+                            </div>
+                            <div class="flex flex-wrap gap-3 mt-4">
+                                <span class="px-4 py-1.5 rounded-full text-xs font-medium text-white/70 bg-white/5 border border-white/10">Operations</span>
+                                <span class="px-4 py-1.5 rounded-full text-xs font-medium text-white/70 bg-white/5 border border-white/10">B2B Sales</span>
+                                <span class="px-4 py-1.5 rounded-full text-xs font-medium text-white/70 bg-white/5 border border-white/10">Product Strategy</span>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Project 2 -->
+                    <div class="scroll-anim opacity-0 translate-y-8 transition-all duration-700 delay-200 ease-out group relative rounded-3xl p-8 backdrop-blur-xl bg-white/[0.03] border border-white/[0.08] hover:bg-white/[0.05] hover:border-white/20 overflow-hidden cursor-pointer">
+                        <div class="absolute inset-0 bg-gradient-to-br from-white/[0.05] to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500 pointer-events-none"></div>
+                        <div class="relative z-10 flex flex-col h-full">
+                            <div class="mb-auto">
+                                <h3 class="text-2xl md:text-3xl font-semibold text-white mb-4 group-hover:text-blue-400 transition-colors duration-300">KrunchFit</h3>
+                                <p class="text-white/60 mb-8 font-light leading-relaxed">Generated ₹50K+ revenue selling protein snack packs to students. Tested pricing bundles and positioning strategies, managing sourcing, inventory, and on-ground sales for 100+ students and closing B2B deals.</p>
+                            </div>
+                            <div class="flex flex-wrap gap-3 mt-4">
+                                <span class="px-4 py-1.5 rounded-full text-xs font-medium text-white/70 bg-white/5 border border-white/10">Revenue Generation</span>
+                                <span class="px-4 py-1.5 rounded-full text-xs font-medium text-white/70 bg-white/5 border border-white/10">Inventory</span>
+                                <span class="px-4 py-1.5 rounded-full text-xs font-medium text-white/70 bg-white/5 border border-white/10">Customer Validation</span>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Project 3 -->
+                    <div class="scroll-anim opacity-0 translate-y-8 transition-all duration-700 delay-300 ease-out group relative rounded-3xl p-8 backdrop-blur-xl bg-white/[0.03] border border-white/[0.08] hover:bg-white/[0.05] hover:border-white/20 overflow-hidden cursor-pointer">
+                        <div class="absolute inset-0 bg-gradient-to-br from-white/[0.05] to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500 pointer-events-none"></div>
+                        <div class="relative z-10 flex flex-col h-full">
+                            <div class="mb-auto">
+                                <h3 class="text-2xl md:text-3xl font-semibold text-white mb-4 group-hover:text-blue-400 transition-colors duration-300">Seekho Expansion Strategy</h3>
+                                <p class="text-white/60 mb-8 font-light leading-relaxed">Conducted primary/secondary market research on India's short-form video market to map out tier 2/3 female user segments. Created TAM/SAM/SOM estimates and an expansion strategy deck.</p>
+                            </div>
+                            <div class="flex flex-wrap gap-3 mt-4">
+                                <span class="px-4 py-1.5 rounded-full text-xs font-medium text-white/70 bg-white/5 border border-white/10">Market Research</span>
+                                <span class="px-4 py-1.5 rounded-full text-xs font-medium text-white/70 bg-white/5 border border-white/10">GTM Strategy</span>
+                                <span class="px-4 py-1.5 rounded-full text-xs font-medium text-white/70 bg-white/5 border border-white/10">Data Analysis</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Experience Section -->
+        <section id="experience" class="relative z-20 bg-[#121212] flex flex-col justify-center py-20 px-6 md:px-20">
+            <div class="max-w-4xl mx-auto w-full">
+                <div class="scroll-anim opacity-0 translate-y-12 transition-all duration-700 ease-out mb-16">
+                    <h2 class="text-4xl md:text-5xl font-bold text-white mb-4 tracking-tight">Experience</h2>
+                </div>
+
+                <div class="space-y-12">
+                    <!-- Experience 1 -->
+                    <div class="scroll-anim opacity-0 -translate-x-8 transition-all duration-700 ease-out delay-100 relative pl-8 md:pl-0">
+                        <div class="hidden md:block absolute left-[150px] top-2 bottom-[-48px] w-px bg-white/10 last:bg-transparent"></div>
+                        <div class="flex flex-col md:flex-row gap-4 md:gap-12 relative">
+                            <div class="absolute left-[-32px] md:left-[146px] top-2.5 w-2 h-2 rounded-full bg-blue-500 shadow-[0_0_10px_rgba(59,130,246,0.8)]"></div>
+                            <div class="md:w-[130px] flex-shrink-0 pt-1">
+                                <p class="text-white/40 text-sm font-medium tracking-wide">2023 - 2025</p>
+                                <p class="text-white/30 text-xs mt-1 uppercase tracking-wider hidden md:block">Bengaluru</p>
+                            </div>
+                            <div class="flex-1 pb-8 md:pb-0">
+                                <h3 class="text-2xl font-semibold text-white group-hover:text-blue-400 transition-colors">Founder/Builder</h3>
+                                <h4 class="text-lg text-white/70 font-medium mb-4">Procureflow <span class="md:hidden text-white/30 text-sm font-normal">— Bengaluru</span></h4>
+                                <ul class="space-y-3">
+                                    <li class="text-white/60 font-light leading-relaxed flex items-start">
+                                        <span class="text-blue-500/50 mr-3 mt-1.5 text-xs">●</span>
+                                        Researched 15+ SME procurement workflows to identify inefficiencies in RFQ processing across emails, PDFs, and spreadsheets.
+                                    </li>
+                                    <li class="text-white/60 font-light leading-relaxed flex items-start">
+                                        <span class="text-blue-500/50 mr-3 mt-1.5 text-xs">●</span>
+                                        Built an MVP in ~1 week using Claude Code and automation tools that extracts 10+ procurement fields (supplier, price, MOQ, delivery timeline) from unstructured inquiries.
+                                    </li>
+                                    <li class="text-white/60 font-light leading-relaxed flex items-start">
+                                        <span class="text-blue-500/50 mr-3 mt-1.5 text-xs">●</span>
+                                        Currently testing automated inquiry structuring and supplier response tracking aimed at reducing RFQ processing time by ~50–60%.
+                                    </li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Experience 2 -->
+                    <div class="scroll-anim opacity-0 -translate-x-8 transition-all duration-700 ease-out delay-200 relative pl-8 md:pl-0">
+                        <div class="hidden md:block absolute left-[150px] top-2 bottom-[-48px] w-px bg-white/10 last:bg-transparent"></div>
+                        <div class="flex flex-col md:flex-row gap-4 md:gap-12 relative">
+                            <div class="absolute left-[-32px] md:left-[146px] top-2.5 w-2 h-2 rounded-full bg-blue-500 shadow-[0_0_10px_rgba(59,130,246,0.8)]"></div>
+                            <div class="md:w-[130px] flex-shrink-0 pt-1">
+                                <p class="text-white/40 text-sm font-medium tracking-wide">2021 - 2022</p>
+                                <p class="text-white/30 text-xs mt-1 uppercase tracking-wider hidden md:block">Hyderabad</p>
+                            </div>
+                            <div class="flex-1 pb-8 md:pb-0">
+                                <h3 class="text-2xl font-semibold text-white group-hover:text-blue-400 transition-colors">Digital Operations Intern</h3>
+                                <h4 class="text-lg text-white/70 font-medium mb-4">Dr.Smart <span class="md:hidden text-white/30 text-sm font-normal">— Hyderabad</span></h4>
+                                <ul class="space-y-3">
+                                    <li class="text-white/60 font-light leading-relaxed flex items-start"><span class="text-blue-500/50 mr-3 mt-1.5 text-xs">●</span>Increased online engagement across 10 healthcare client accounts by managing social media calendars and publishing 20+ posts monthly across Instagram, Facebook, and YouTube.</li>
+                                    <li class="text-white/60 font-light leading-relaxed flex items-start"><span class="text-blue-500/50 mr-3 mt-1.5 text-xs">●</span>Streamlined campaign planning and reporting by centralizing content tracking for multiple doctor profiles.</li>
+                                    <li class="text-white/60 font-light leading-relaxed flex items-start"><span class="text-blue-500/50 mr-3 mt-1.5 text-xs">●</span>Launched and managed social media presence for new clinics and specialists during early company expansion.</li>
+                                    <li class="text-white/60 font-light leading-relaxed flex items-start"><span class="text-blue-500/50 mr-3 mt-1.5 text-xs">●</span>Worked as an early startup team member, supporting cross-functional tasks including client coordination, content creation, and campaign setup. Reached 10,000 customers, driving sales through a 2% conversion rate for masterclass subscriptions, live classes, and on demand content.</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Education Section -->
+        <section id="education" class="relative z-20 bg-[#121212] flex flex-col justify-center py-20 px-6 md:px-20">
+            <div class="max-w-4xl mx-auto w-full">
+                <div class="scroll-anim opacity-0 translate-y-12 transition-all duration-700 ease-out mb-16">
+                    <h2 class="text-4xl md:text-5xl font-bold text-white mb-4 tracking-tight">Education</h2>
+                </div>
+
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                    <div class="scroll-anim opacity-0 translate-y-6 transition-all duration-500 delay-100 bg-white/[0.02] border border-white/[0.05] rounded-2xl p-6 hover:bg-white/[0.04] transition-colors">
+                        <div class="flex justify-between items-start mb-4">
+                            <div><h3 class="text-lg font-semibold text-white">Mesa School of Business</h3><p class="text-white/50 text-sm mt-1">Bengaluru</p></div>
+                            <span class="text-blue-400/80 text-xs font-medium px-2.5 py-1 rounded-full bg-blue-500/10 border border-blue-500/20 whitespace-nowrap ml-4">2025 - 2029</span>
+                        </div>
+                        <p class="text-white/70 font-light text-sm leading-relaxed">Undergraduate Program in Business Management & Entrepreneurship</p>
+                    </div>
+                    <div class="scroll-anim opacity-0 translate-y-6 transition-all duration-500 delay-200 bg-white/[0.02] border border-white/[0.05] rounded-2xl p-6 hover:bg-white/[0.04] transition-colors">
+                        <div class="flex justify-between items-start mb-4">
+                            <div><h3 class="text-lg font-semibold text-white">Indian Institute of Management</h3><p class="text-white/50 text-sm mt-1">Bengaluru</p></div>
+                            <span class="text-blue-400/80 text-xs font-medium px-2.5 py-1 rounded-full bg-blue-500/10 border border-blue-500/20 whitespace-nowrap ml-4">2025 - 2028</span>
+                        </div>
+                        <p class="text-white/70 font-light text-sm leading-relaxed">Bachelor of Business Administration in Digital Business & Entrepreneurship</p>
+                    </div>
+                    <div class="scroll-anim opacity-0 translate-y-6 transition-all duration-500 delay-300 bg-white/[0.02] border border-white/[0.05] rounded-2xl p-6 hover:bg-white/[0.04] transition-colors">
+                        <div class="flex justify-between items-start mb-4">
+                            <div><h3 class="text-lg font-semibold text-white">Delhi Public School</h3><p class="text-white/50 text-sm mt-1">Hyderabad</p></div>
+                            <span class="text-blue-400/80 text-xs font-medium px-2.5 py-1 rounded-full bg-blue-500/10 border border-blue-500/20 whitespace-nowrap ml-4">2025</span>
+                        </div>
+                        <p class="text-white/70 font-light text-sm leading-relaxed">High School</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Tools Section -->
+        <section id="tools" class="relative z-20 bg-[#121212] flex flex-col justify-center py-20 px-6 md:px-20 pb-32">
+            <div class="max-w-4xl mx-auto w-full text-center">
+                <div class="scroll-anim opacity-0 translate-y-8 transition-all duration-600 ease-out mb-12">
+                    <h2 class="text-3xl md:text-4xl font-bold text-white mb-4 tracking-tight">Tools & Stack</h2>
+                    <p class="text-white/50 font-light">The technologies that power my building process.</p>
+                </div>
+
+                <div class="flex flex-wrap justify-center gap-4 md:gap-6">
+                    <div class="scroll-anim opacity-0 scale-90 transition-all duration-500 delay-100 ease-[cubic-bezier(0.175,0.885,0.32,1.275)] px-8 py-4 rounded-full bg-gradient-to-r from-pink-500/20 to-rose-500/20 border border-pink-500/30 backdrop-blur-md shadow-lg shadow-black/20 hover:scale-105 cursor-default group hover:opacity-100 hover:scale-100"><span class="text-white font-medium tracking-wide">Lovable</span></div>
+                    <div class="scroll-anim opacity-0 scale-90 transition-all duration-500 delay-200 ease-[cubic-bezier(0.175,0.885,0.32,1.275)] px-8 py-4 rounded-full bg-gradient-to-r from-blue-500/20 to-cyan-500/20 border border-blue-500/30 backdrop-blur-md shadow-lg shadow-black/20 hover:scale-105 cursor-default group hover:opacity-100 hover:scale-100"><span class="text-white font-medium tracking-wide">Google AI Studio</span></div>
+                    <div class="scroll-anim opacity-0 scale-90 transition-all duration-500 delay-300 ease-[cubic-bezier(0.175,0.885,0.32,1.275)] px-8 py-4 rounded-full bg-gradient-to-r from-yellow-500/20 to-orange-500/20 border border-yellow-500/30 backdrop-blur-md shadow-lg shadow-black/20 hover:scale-105 cursor-default group hover:opacity-100 hover:scale-100"><span class="text-white font-medium tracking-wide">Bolt</span></div>
+                    <div class="scroll-anim opacity-0 scale-90 transition-all duration-500 delay-400 ease-[cubic-bezier(0.175,0.885,0.32,1.275)] px-8 py-4 rounded-full bg-gradient-to-r from-purple-500/20 to-indigo-500/20 border border-purple-500/30 backdrop-blur-md shadow-lg shadow-black/20 hover:scale-105 cursor-default group hover:opacity-100 hover:scale-100"><span class="text-white font-medium tracking-wide">Claude</span></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Footer -->
+        <footer class="py-10 text-center text-white/30 text-sm border-t border-white/5 bg-[#121212] relative z-20">
+            <p id="footer-text"></p>
+        </footer>
+    </div>
+    
+    <script src="script.js"></script>
+</body>
+</html>
